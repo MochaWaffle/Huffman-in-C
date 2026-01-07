@@ -1,0 +1,4 @@
+- Created proj1 directory and readMe.txt file - 2/10/25
+- Created huffman.c file, Makefile - 2/10/25
+- Wrote a hello world function in huffman.c to test Makefile - 2/10/25
+- Makefile successfully complies huffman.c - 2/10/25 
